@@ -452,7 +452,7 @@
         
         <text x="40" y="28" class="stat-lbl" font-weight="700" letter-spacing="0.5px">CURRENT FOCUS</text>
         <text x="20" y="50" font-size="15px" font-weight="700" fill="#ffffff">AgyPilot</text>
-        <text x="20" y="68" font-size="11px" font-weight="400" fill="#94a3b8">C# • Active 15m ago</text>
+        <text x="20" y="68" font-size="11px" font-weight="400" fill="#94a3b8">PowerShell • Active 8h ago</text>
       </g>
     </a>
   </g>
@@ -466,7 +466,7 @@
     <text x="492" y="20" class="section-title">Top Languages</text>
     
         <g transform="translate(460, 50)">
-          <text x="0" y="15" class="card-desc" font-weight="600">C#</text>
+          <text x="0" y="15" class="card-desc" font-weight="600">PowerShell</text>
           <text x="330" y="15" class="card-desc" font-weight="700" fill="#FF5E97">33.3%</text>
           <rect x="0" y="25" width="330" height="8" rx="4" fill="rgba(255, 255, 255, 0.05)" />
           <rect x="0" y="25" width="109.99999999999997" height="8" rx="4" fill="#FF5E97">
